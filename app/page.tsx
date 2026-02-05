@@ -19,10 +19,9 @@ export default function Home() {
                 console.error("Format bookmark salah");
             }
         }
-        setMounted(true); // Tandai bahwa komponen sudah nempel di browser
+        setMounted(true); 
     }, []);
 
-    // Selama belum 'mounted', jangan render list dulu untuk menghindari mismatch
     if (!mounted) return null;
 
     return (

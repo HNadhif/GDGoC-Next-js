@@ -47,16 +47,24 @@
     font-weight: bold;
 }
 
+.titleLink {
+    text-decoration: none;
+    display: block;
+}
+
 .title {
     font-size: 1.25rem;
     font-weight: 700;
     margin: 0.75rem 0;
     color: #1e293b;
     cursor: pointer;
+    text-decoration: none;
+    display: block;
 }
 
 .title:hover {
     color: #2563eb;
+    text-decoration: none;
 }
 
 .author {
@@ -79,6 +87,12 @@
     color: #3b82f6;
     text-decoration: none;
     font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.readMore:hover {
+    text-decoration: none;
+    opacity: 0.8;
 }
 
 .header {
@@ -149,4 +163,131 @@
     border-radius: 50%;
     z-index: 1;
     pointer-events: none; /* Agar tidak menghalangi klik teks */
+}
+
+/* Detail Page */
+.detailContainer {
+  max-width: 800px; /* Lebih ramping agar enak dibaca (Typography focus) */
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.backLink {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: #64748b;
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: color 0.2s;
+}
+
+.backLink:hover {
+  color: #3b82f6;
+}
+
+.detailHeader {
+  margin-bottom: 3rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 2rem;
+}
+
+.detailTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #1e293b;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.metaInfo {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.contentBody {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #334155;
+  white-space: pre-wrap; /* Agar baris baru di data dummy terbaca */
+}
+
+/* Button Vibe */
+.bookmarkBtn {
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 99px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 2px solid #3b82f6;
+}
+
+.btnSave {
+  background: transparent;
+  color: #3b82f6;
+}
+
+.btnRemove {
+  background: #3b82f6;
+  color: white;
+}
+
+.bookmarkBtn:hover {
+  transform: scale(1.05);
+}
+
+/* Container untuk tombol navigasi */
+.navContainer {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    position: relative;
+    z-index: 20;
+}
+
+.navButton {
+    padding: 0.75rem 1.5rem;
+    border-radius: 99px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btnPrimary {
+    background-color: #1e293b;
+    color: #ffffff;
+    border: 1px solid #1e293b;
+    box-shadow: 0 4px 12px rgba(30, 41, 59, 0.2);
+}
+
+.btnPrimary:hover {
+    background-color: #334155;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(30, 41, 59, 0.3);
+}
+
+.btnOutline {
+    background-color: #ffffff;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.btnOutline:hover {
+    border-color: #3b82f6;
+    color: #3b82f6;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(59, 130, 246, 0.1);
+}
+
+.navButton:active {
+    transform: translateY(0);
 }
